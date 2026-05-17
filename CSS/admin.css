@@ -1,0 +1,432 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    /* Deep Space Gradient */
+    background: linear-gradient(-45deg, #0f172a, #1e293b, #0f172a, #111827);
+    background-size: 400% 400%;
+    animation: gradientShift 15s ease infinite;
+    min-height: 100vh;
+    color: #f8fafc;
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Gradient Logo Style */
+nav h1 {
+    background: linear-gradient(to right, #38bdf8, #818cf8);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+}
+
+.btn-acc {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn-logout {
+    background: #fb7185;
+    padding: 8px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-logout:hover {
+    background: #e11d48;
+    box-shadow: 0 0 15px rgba(251, 113, 133, 0.4);
+}
+
+/* Section Table Styling */
+.section {
+    padding: 40px 150px;
+    position: relative;
+}
+
+.table-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.product-add {
+    background: #38bdf8;
+    color: #0f172a;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.product-add:hover {
+    background: #7dd3fc;
+    transform: translateY(-2px);
+}
+
+
+/* Add Product  */
+.slider-content{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: -0;
+    left: 0;
+    background: rgb(255,255,255, .1);
+    backdrop-filter: blur(2px);
+    align-items: center;
+    justify-content: center;
+    transition: .8s;
+    display: none;
+    padding: 30px;
+}
+
+
+.slider-content.active{
+    display: flex;
+}
+
+.form-content{
+    width: 500px;
+    padding: 20px 30px;  
+    background: #111827;
+    border-radius: 20px;
+    box-shadow: 0 0 1px 1px white;
+    position: relative;
+}
+
+.form-content h2{
+    margin-bottom: 20px;
+}
+
+.form-content .close-btn{
+    position: absolute;
+    right: 15px;
+    top: 15px;
+    font-size: 1.5rem;
+    padding: 10px;
+    transition: .5s;
+}
+
+.form-content .close-btn:hover{
+    color: #fb7185;
+    cursor: pointer;
+}
+
+.form-content .product-content{
+    margin-bottom: 20px;
+}
+
+.product-content label{
+    display: block;
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+
+.product-content input{
+    padding: 12px 8px;
+    font-weight: 600;
+    font-size: 1rem;
+    width: 100%;
+    border-radius: 5px;
+    background: #1e293b;
+    border: none;
+    color: white;
+}
+
+.product-content textarea{
+    width: 100%;
+    border-radius: 10px;
+    padding: 7px;
+    background: #1e293b;
+    border: none;
+    color: white;
+}
+
+.form-content .btn-group{
+    float: right;
+}
+
+.form-content .btn-group button{
+    padding: 10px 15px;
+    border: none;
+    margin: 10px;
+    font-weight: 600;
+    border-radius: 7px;
+    color: white;
+}
+
+.form-content .btn-group .cancel-btn{
+    background: #ff6b81;
+    transition: .5s;
+    cursor: pointer;
+}
+
+.form-content .btn-group .cancel-btn:hover{
+    background: #ff4757;
+    transform:translateY(-2px);
+    box-shadow: 0 5px 3px #ff6b81;
+}
+
+.form-content .btn-group .save-btn{
+    background: #70a1ff;
+    transition: .5s;
+    cursor: pointer;
+}
+
+.form-content .btn-group .save-btn:hover{
+    background: #5352ed;
+    transform:translateY(-2px);
+    box-shadow: 0 5px 3px #70a1ff;
+}
+
+
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th {
+    background: rgba(255, 255, 255, 0.1);
+    text-align: left;
+    padding: 15px;
+    color: #94a3b8;
+    font-size: 1.2rem;
+}
+
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    vertical-align: middle;
+}
+
+
+td img {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+
+/* Action Buttons */
+.action {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 36px 15px !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    min-height: 80px;
+}
+
+.btn-edit,
+.btn-delete {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35px;
+    height: 35px;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.05);
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-edit:hover {
+    background: rgba(56, 189, 248, 0.2);
+    border-bottom: 2px solid #38bdf8;
+}
+
+.btn-delete:hover {
+    background: rgba(251, 113, 133, 0.2);
+    border-bottom: 2px solid #fb7185;
+}
+
+
+/* Edit Content */
+.edit-content{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: -0;
+    left: 0;
+    background: rgb(255,255,255, .1);
+    backdrop-filter: blur(2px);
+    align-items: center;
+    justify-content: center;
+    transition: .8s;
+    display: none;
+    padding: 30px;
+}
+
+.edit-content.editActive{
+    display: flex;
+}
+
+
+
+
+/* --- Master Media Queries --- */
+
+/* 1. Desktop & Large Tablets (Max-width: 1024px) */
+@media screen and (max-width: 1024px) {
+    .section {
+        padding: 40px 50px; /* 150px padding layout-ah crush pannama thadukum */
+    }
+}
+
+/* 2. Small Tablets & Landscape Mobile (Max-width: 768px) */
+@media screen and (max-width: 768px) {
+    nav {
+        padding: 15px 25px;
+    }
+
+    nav h1 {
+        font-size: 1.6rem;
+    }
+
+    .section {
+        padding: 20px;
+    }
+
+    .table-header {
+        flex-direction: column;
+        gap: 15px;
+        align-items: flex-start;
+    }
+
+    .table-details {
+        overflow-x: auto;
+    }
+
+    table {
+        min-width: 650px; /* Horizontal scroll layout structural break thadukum */
+    }
+}
+
+/* 3. Smart Phones (Max-width: 480px) */
+@media screen and (max-width: 480px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    .btn-acc {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    /* FIX 1: Add/Edit Product Form Responsive Magic */
+    .form-content {
+        width: 100% !important; /* Fixed 500px mobile-la screen-ah vittu veliya pogaama thadukum */
+        max-width: 380px;
+        padding: 20px;
+        border-radius: 15px;
+    }
+
+    .form-content .btn-group {
+        float: none; /* Float reset panrom */
+        display: flex;
+        justify-content: flex-end;
+        width: 100%;
+    }
+
+    .form-content .btn-group button {
+        margin: 5px;
+        padding: 10px 12px;
+        font-size: 0.9rem;
+    }
+
+    /* FIX 2: Table to Card View Alignment */
+    table, thead, tbody, th, td, tr {
+        display: block;
+    }
+
+    thead {
+        display: none; /* Mobile-la columns hidden */
+    }
+
+    tbody tr {
+        margin-bottom: 25px;
+        background: rgba(255, 255, 255, 0.02);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 12px;
+        padding: 15px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    td {
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        padding: 12px 5px !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    /* Left side header values correctly dynamic alignment string push */
+    td::before {
+        content: attr(data-label);
+        float: left;
+        font-weight: 600;
+        color: #38bdf8; /* Accent light-blue color */
+        padding-right: 15px;
+        text-align: left;
+    }
+
+    td:last-of-type {
+        border-bottom: none;
+    }
+
+    td img {
+        width: 55px;
+        height: 55px;
+    }
+
+    /* FIX 3: Action Buttons Boundary reset */
+    .action {
+        justify-content: flex-end !important; /* Card key-value logic node sync aagum */
+        padding: 15px 5px 5px 5px !important;
+        min-height: auto;
+    }
+}

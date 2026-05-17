@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Page</title>
+    <link rel="stylesheet" href="./CSS/admin.css">
+    <script src="https://kit.fontawesome.com/813edf5da5.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <div class="container">
+        <nav>
+            <h1>Admin Panel</h1>
+
+            <div class="btn-acc">
+                <div class="account">
+                    <h3>Account : <span>Admin</span></h3>
+                </div>
+
+                <div class="btn-logout">
+                    Logout
+                </div>
+            </div>
+        </nav>
+
+        <div class="section">
+            <section>
+                <div class="table-header">
+                    <h1>Product Panel</h1>
+
+                    <div class="product-details">
+                        <div class="total-product">
+                            <p>Totla Product : 0</p>
+                        </div>
+                        <button class="product-add">Add Product</button>
+                    </div>
+                </div>
+
+                <!-- Add Product -->
+                <div class="slider-content">
+                    <div class="form-content">
+                        <h2>Add Product</h2>
+                        <div class="product-name product-content">
+                            <label for="productname">Product Name</label>
+                            <input type="text" placeholder="Enter the Product Name" id="productname">
+                        </div>
+
+                        <div class="price product-content">
+                            <label for="price">Price ($)</label>
+                            <input type="text" placeholder="Enter the Price" id="price">
+                        </div>
+
+                        <div class="img-link product-content">
+                            <label for="img-link">Image URL</label>
+                            <input type="text" placeholder="Enter your Image URL" id="img-link">
+                        </div>
+
+                        <div class="product-descripation product-content">
+                            <label for="product-descripation">Descripation</label>
+                            <textarea name="" id="" cols="30" rows="4"></textarea>
+                        </div>
+
+                        <div class="btn-group">
+                            <button class="cancel-btn">Cancel</button>
+                            <button class="save-btn">Save Product</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="table-details">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Image</th>
+                                <th>Name</th>
+                                <th>Price($)</th>
+                                <th>Descripation</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <!-- Dynamic Data -->
+                            
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- edit-Content -->
+            <div class="edit-content">
+                <div class="form-content">
+                    <h2>Edit Product</h2>
+
+                    <div class="product-name product-content">
+                        <label for="productname">Product Name</label>
+                        <input type="text" placeholder="Enter the Product Name" id="productname-edit">
+                    </div>
+
+                    <div class="price product-content">
+                        <label for="price">Price ($)</label>
+                        <input type="text" placeholder="Enter the Price" id="price-edit">
+                    </div>
+
+                    <div class="img-link product-content">
+                        <label for="img-link">Image URL</label>
+                        <input type="text" placeholder="Enter your Image URL" id="img-link-edit">
+                    </div>
+
+                    <div class="product-descripation-edit product-content">
+                        <label for="product-descripation">Descripation</label>
+                        <textarea name="" id="" cols="30" rows="4"></textarea>
+                    </div>
+
+                    <div class="btn-group">
+                        <button class="cancel-btn edit-cancelBtn">Cancel</button>
+                        <button class="save-btn edit-saveBtn">Save Product</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+
+    <script src="./JS/admin.js"></script>
+</body>
+
+</html>

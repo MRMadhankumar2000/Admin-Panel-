@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup</title>
+    <link rel="stylesheet" href="./CSS/signup.css">
+</head>
+
+<body>
+    <div class="container">
+        <form>
+            <div class="user input-box">
+                <input type="text" id="username" placeholder="Enter the User Name">
+                <p class="error-msg">Error Message</p>
+            </div>
+            <div class="pwd input-box">
+                <input type="password" id="pwd" placeholder="Enter the Password">
+                <p class="error-msg">Error Message</p>
+            </div>
+            <div class="cpwd input-box">
+                <input type="password" id="cpwd" placeholder="Enter the Confirm Password">
+                <p class="error-msg">Error Message</p>
+            </div>
+
+            <div class="dropdown input-box">
+                <select class="drop-menu">
+                    <option value="select your Option">Select your Option</option>
+                    <option value="admin">Admin</option>
+                    <option value="user">User</option>
+                </select>
+            </div>
+
+            <p class="accLogin">Already Have Accout! <a href="./index.html">LogIn</a></p>
+
+            <button type="submit">SignUp</button>
+        </form>
+    </div>
+
+
+
+    <script src="./JS/signup.js"></script>
+</body>
+
+</html>

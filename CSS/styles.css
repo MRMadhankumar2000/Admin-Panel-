@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+.container {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+    background-size: 500%;
+    animation: gradient 4.5s infinite linear;
+    padding: 20px;
+}
+
+form {
+    background-color: rgb(255,255,255,.5);
+    padding: 20px;
+    width: 420px;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    backdrop-filter: blur(5px);
+    border-radius: 10px;
+}
+
+.input-box {
+    width: 100%;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    font-weight: 500;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+.error-msg{
+    display: none;
+}
+
+.error-msg.error{
+    display: block;
+    color: #ff5252;
+    font-weight: 600;
+}
+
+.accCreate{
+    color: white;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 5px;
+    transition: .7s;
+    cursor: pointer;
+    border: none;
+    color: #ffffff;
+    background-color: #e73c7e;
+}
+
+.btn-login:hover {
+    transform: scale(1.03);
+    background: linear-gradient(135deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+    color: white;
+    background-size: 200%;
+    animation: gradient 2.5s infinite linear;
+}
+
+@keyframes gradient {
+    0% {
+        background-position: 0%, 50%;
+    }
+
+    50% {
+        background-position: 100%, 50%;
+    }
+
+    100% {
+        background-position: 0%, 50%;
+    }
+}
